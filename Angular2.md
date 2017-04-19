@@ -1,6 +1,6 @@
 ### INSTALL
 1) Install [NodeJS](https://nodejs.org/en/download/)
-2) Open a terminal/cmd. Type 'npm install @angular/cli'
+2) Open a terminal/cmd. Type 'npm install -g @angular/cli'
 
 ### CREATE A NEW PROJECT
 From cmd, navigate to the folder where you want to create a new project. Then type 'ng new <project-name>'.
